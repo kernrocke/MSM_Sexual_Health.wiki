@@ -4,6 +4,7 @@
 In this report we document the work for an investigation into the barriers and facilitators to use and awareness of pre-exposure prophylaxis (PrEP) and post exposure prophylaxis (PEP) among gbMSM in Barbados. Data was collected using an online survey using members of social support groups and snow ball sampling with key advocates within the community. The data collected is anonymized and contains no identifiable information on participants. It is hoped that this work will form the baseline foundation for future interventions to foster the expansion of the PrEP programme in Barbados. 
 
 Project team:
+
 |DO file|Role|
 |---|---|
 |Eden Augustus|Project Lead|
