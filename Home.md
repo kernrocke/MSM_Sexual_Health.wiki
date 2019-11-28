@@ -15,6 +15,7 @@ For details of each Stata algorithm in this project, see the Table below:
   
 |DO file|Description|
 |---|---|
+|`SHS_analysis_000`|Statistical Analysis Plan|
 |`SHS_PrEP_PEP_001`|Data cleaning of detailed raw data export from online data repository|
 |`SHS_PrEP_PEP_001`|Data cleaning of condensed raw data export from online data repository|
 |`SHS_analysis_001`|Analysis of data for dissemination purposes|
